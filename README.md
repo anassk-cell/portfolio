@@ -43,7 +43,7 @@ An AI-assisted shopping experience that helps structure requirements and compare
 
 - **Stack:** React, Vite, TypeScript, Node.js, Express
 - **Highlights:** Requirement extraction, product suitability interface, and contextual shopping assistance.
-- **Static preview:** [Open GitHub Pages](https://anassk-cell.github.io/NOVAPICK-AI-SLAESMAN/)
+- **Preview:** GitHub Pages deployment is being debugged; check the repository Actions tab for status.
 
 ### [Student Assignment Tracker](https://github.com/anassk-cell/student-assignment-tracker)
 A browser-based assignment tracker for managing due dates, priorities, and completion status.
