@@ -36,7 +36,7 @@ A smart parking management concept focused on the Mumbai Metropolitan Region.
 
 - **Stack:** React, Vite, Node.js, Express, MongoDB
 - **Highlights:** Parking discovery interface, operator workflows, booking API flows, and MMR-focused location validation.
-- **Static preview:** [Open GitHub Pages](https://anassk-cell.github.io/ParkEase/)
+- **Preview:** GitHub Pages deployment is being debugged; check the repository Actions tab for status.
 
 ### [NOVAPICK — AI Shopping Assistant](https://github.com/anassk-cell/NOVAPICK-AI-SLAESMAN)
 An AI-assisted shopping experience that helps structure requirements and compare product choices.
